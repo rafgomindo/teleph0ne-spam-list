@@ -12,6 +12,7 @@ number,severity,category
 +12122702479,2,scam
 +12125525100,2,telemarketing
 +12125615117,2,telemarketing
++12136494812,2,telemarketing
 +12142269139,2,robocall
 +12143085316,2,scam
 +12145845873,2,scam
@@ -42,6 +43,7 @@ number,severity,category
 +13214991876,2,robocall
 +13218661469,2,robocall
 +13344448105,2,scam
++13473542448,2,telemarketing
 +13524584610,2,telemarketing
 +13528041705,2,robocall
 +14029302580,2,robocall
@@ -74,13 +76,16 @@ number,severity,category
 +15732105968,2,robocall
 +15752950416,2,robocall
 +15853228836,2,robocall
++15854847673,2,robocall
 +16026617135,2,telemarketing
 +16095449992,2,robocall
++16142127561,2,telemarketing
 +16193047030,2,robocall
 +16362343231,2,telemarketing
 +16466631660,2,robocall
 +16502155637,2,scam
 +16573599459,2,robocall
++16612499877,2,robocall
 +16693105659,2,robocall
 +17022668047,2,robocall
 +17024052829,2,robocall
@@ -128,6 +133,13 @@ number,severity,category
 +18333660127,2,telemarketing
 +18334284824,2,robocall
 +18334351818,2,telemarketing
++18334752423,2,robocall
++18335443850,2,robocall
++18335447239,2,robocall
++18335447981,2,robocall
++18335448458,2,robocall
++18335656926,2,robocall
++18335657383,2,robocall
 +18335752261,2,robocall
 +18336524153,2,robocall
 +18336625686,2,robocall
@@ -164,6 +176,7 @@ number,severity,category
 +18447103179,2,robocall
 +18447920837,2,robocall
 +18447921140,2,robocall
++18448367228,2,telemarketing
 +18506548810,2,robocall
 +18552072889,2,robocall
 +18553164622,2,robocall
@@ -263,6 +276,7 @@ number,severity,category
 +18668014646,2,robocall
 +18668682030,2,robocall
 +18668817582,2,telemarketing
++18669231419,2,robocall
 +18669264168,2,robocall
 +18669604682,2,robocall
 +18669824903,2,robocall
@@ -280,6 +294,7 @@ number,severity,category
 +18773721079,2,robocall
 +18773921209,2,robocall
 +18774291442,2,robocall
++18774674047,2,robocall
 +18775141448,2,robocall
 +18775141450,2,telemarketing
 +18775141719,2,telemarketing
@@ -329,6 +344,8 @@ number,severity,category
 +18883104513,2,robocall
 +18883104941,2,robocall
 +18883561968,2,robocall
++18883680131,2,scam
++18883680174,2,scam
 +18883818581,2,telemarketing
 +18883821222,2,robocall
 +18884314549,2,telemarketing
